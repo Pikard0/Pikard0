@@ -21,6 +21,9 @@ I build practical web applications, backend services and study projects with a f
 | [react-study-planner](https://github.com/Pikard0/react-study-planner) | Study planner application | React, TypeScript, Vite |
 | [vue-lottery-app](https://github.com/Pikard0/vue-lottery-app) | Lottery application with state management and routing | Vue 3, Pinia, TypeScript |
 | [solarpunk-godot-prototype](https://github.com/Pikard0/solarpunk-godot-prototype) | 3D solarpunk prototype | Godot, GDScript |
+| [helios-covenant](https://github.com/Pikard0/helios-covenant) | Solar System survival-strategy prototype with a modular Dyson Sphere | Godot 4, GDScript |
+| [appointment-service-testing](https://github.com/Pikard0/appointment-service-testing) | Boundary-focused service tests with dependency isolation | Python, pytest |
+| [smart-goals-dashboard](https://github.com/Pikard0/smart-goals-dashboard) | Local-first SMART goals dashboard | TypeScript, JavaScript, HTML, CSS |
 
 ## Currently improving
 
